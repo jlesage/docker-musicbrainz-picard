@@ -84,6 +84,11 @@ app:
           docker exec <container name> picard-cli -e load mbid://release/dbd0ce67-cae6-33eb-8f5a-1143a30c2353
           ```
   changelog:
+    - version: 26.12.3
+      date: 2026-12-22
+      changes:
+        - 'Updated baseimage to version 4.15.4, which brings the following changes:'
+        - '2:The underlying distro packages have been updated to get all security updates.'
     - version: 26.12.2
       date: 2026-12-05
       changes:
